@@ -5,7 +5,7 @@ Senior MLOps and AI Platform Engineer with **6+ years of experience** developing
 
 **Portfolio:** [gichelliaisolutions.com](https://gichelliaisolutions.com) 
 
-**LinkedIn:** [https://linkedin.com](https://linkedin.com)
+**LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/gissellagonzalez/)
 
 **Contact:** ventogichelli@gmail.com
 
